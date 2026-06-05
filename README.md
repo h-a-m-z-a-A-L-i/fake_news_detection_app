@@ -12,8 +12,8 @@ Expo / React Native app that analyzes news articles for credibility using a Gemi
 ## Setup
 
 ```powershell
-git clone https://github.com/YOUR_USER/YOUR_REPO.git
-cd YOUR_REPO
+git clone https://github.com/h-a-m-z-a-A-L-i/fake_news_detection_app.git
+cd fake_news_detection_app
 npm install
 copy .env.example .env
 ```
