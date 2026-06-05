@@ -1,0 +1,62 @@
+# Dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native — keep android/ source; ignore machine-specific and build output
+ios/
+android/local.properties
+android/.gradle/
+android/build/
+android/app/build/
+android/app/.cxx/
+android/.idea/
+android/**/*.iml
+
+# Release binaries (use GitHub Releases, not the repo)
+*.apk
+*.aab
+
+# Signing / secrets
+*.orig.*
+*.jks
+*.keystore
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.pem
+
+# Environment (use .env.example as template)
+.env
+.env*.local
+
+# Metro
+.metro-health-check*
+
+# Debug logs
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+pnpm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# TypeScript / tooling
+*.tsbuildinfo
+.vercel
+
+# IDE (optional local settings)
+.idea/
+.vscode/
+*.swp
+*~
+
+# Replit deploy artifacts (not needed for local / GitHub clone)
+.replit-artifact/
